@@ -1,0 +1,17 @@
+python-dotenv
+
+mysql-connector-python
+
+pymongo
+certifi
+
+python-mecab-ko
+scikit-learn
+matplotlib
+
+requests
+beautifulsoup4
+
+schedule
+
+python-telegram-bot

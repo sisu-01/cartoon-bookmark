@@ -1,0 +1,8 @@
+config/*
+logs/*
+.idea
+*.pyc
+*.env
+__pycache__
+tests/*
+test.py
