@@ -1,0 +1,11 @@
+.container {
+  display: inline-block;
+  margin-right: 5px;
+  border: .17em solid #ff4747;
+  padding: 0 .3em;
+  height: 1.5em;
+  color: #ff4747;
+  font-size: .7em;
+  font-weight: 700;
+  line-height: initial;
+}
